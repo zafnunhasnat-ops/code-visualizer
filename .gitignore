@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# Node
+node_modules/
+dist/
+
+# Local scratch work (never committed)
+scratch/
+
+# Editors and OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+
+# Secrets (never commit these)
+.env
+.env.*
+!.env.example
+
+# Local databases
+*.sqlite3
+*.db
